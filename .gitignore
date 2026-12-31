@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.pack/
+build/
+release/
+tmp/
+out/
+*.log
+.DS_Store
+.env*
+*.db*
+*.sqlite*
+
+# Local credentials and signing material
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+.npmrc
+*.sqlite-wal
+*.sqlite-shm
+
+# Private design notes
+/品牌概念/*/*.md
+/品牌概念/01-星枢/
+/品牌概念/02-小枢/小枢-三视图与表情.png
